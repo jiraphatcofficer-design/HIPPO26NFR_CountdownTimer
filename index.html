@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIPPO-CountdownTimer</title>
+    <link rel="icon" type="image/png" href="ICE-ICON.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="Background_01.png" alt="Background Image" class="background-image">
+    <!-- เพิ่มรูปใหม่ขนาดเล็ก -->
+    <img src="ICE-Logo.png" alt="Logo Image" class="small-image">
+
+    <div class="container">
+        <h1>Countdown Timer</h1>
+        <p class="event-info"><strong>"HIPPO 2026 National Final Round"</strong> 10:00 AM - 12:00 PM</p>
+        <div class="timer-grid">
+            <div class="timer-box">
+                <h3>BABY HIPPO / LITTLE HIPPO / HIPPO 1 / HIPPO 2 / S1</h3>
+                <p class="timer" id="timer1">01:15:00</p>
+            </div>
+            <div class="timer-box">
+                <h3>HIPPO 3 / HIPPO S2</h3>
+                <p class="timer" id="timer2">01:25:00</p>
+            </div>
+            <div class="timer-box">
+                <h3>HIPPO 4 / HIPPO 5 / HIPPO S3 / HIPPO S4</h3>
+                <p class="timer" id="timer3">01:30:00</p>
+            </div>
+            <div class="timer-box">
+                <h3>HIPPO S5</h3>
+                <p class="timer" id="timer4">01:35:00</p>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="start" onclick="startTimers()">Start</button>
+            <button class="stop" onclick="stopTimers()">Stop</button>
+            <button class="play" onclick="playTimers()">Play</button>
+            <button class="reset" onclick="resetTimers()">Reset</button>
+        </div>
+
+        <div class="marquee-box">
+            <div class="marquee-content">International Champions In Education Co., Ltd. &nbsp;&nbsp; More Information : www.facebook.com/ice.inc.th / www.facebook.com/hippoenglishth
+            &nbsp;&nbsp;&nbsp; Good luck in your exam! Knock them out with your genius.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
